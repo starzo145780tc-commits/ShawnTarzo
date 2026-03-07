@@ -19,7 +19,8 @@ $folder = "uploads/".$imageName;
 
 move_uploaded_file($tempName,$folder);
 
-?> 
+?>
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -64,6 +65,21 @@ body{
     padding:10px;
     border-radius:5px;
 }
+
+.back-btn{
+    margin-top:15px;
+    padding:10px;
+    width:100%;
+    background:#444;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.back-btn:hover{
+    background:#222;
+}
 </style>
 </head>
 
@@ -93,6 +109,10 @@ body{
 <b>Biography</b><br>
 <?php echo $bio; ?>
 </div>
+
+<a href="index.php">
+<button class="back-btn">Back to Form</button>
+</a>
 
 </div>
 

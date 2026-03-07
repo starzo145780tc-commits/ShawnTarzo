@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Personal Profile Generator</title>
+<title>Profile</title>
 
 <style>
 body{
@@ -113,4 +113,4 @@ button:hover{
 </div>
 
 </body>
-</html>
+</html> 
